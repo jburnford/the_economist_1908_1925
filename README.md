@@ -2,7 +2,8 @@
 
 Part of the reading edition at **https://jimclifford.ca/the_economist/**: this repository holds the
 issues of *The Economist* printed in 1908–1925, each article's text beside the Internet Archive scan of its
-page, and the period's full-text search index ([Pagefind](https://pagefind.app/)). Search, the issue
+page. The period's full-text search index ([Pagefind](https://pagefind.app/)) is in
+[jburnford/the_economist_1908_1925_search](https://github.com/jburnford/the_economist_1908_1925_search). Search, the issue
 calendar, and the commodity and place pages are on the hub site
 ([jburnford/the_economist](https://github.com/jburnford/the_economist)).
 
